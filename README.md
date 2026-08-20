@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="https://github.com/CognotEngine/amberpipeline/blob/main/input/LOGO.jpeg" width="300" />
 </p>
@@ -153,7 +155,7 @@ AmberPipeline/
 │   ├── test/                # Test code
 │   └── tools/               # Tool code
 ├── models/                  # Model files
-│   └── sam_vit_h_4b8939.pth # SAM model weights
+│   └── sam2.1_hiera_tiny.pt  # SAM model weights
 ├── modules/                 # Python modules
 │   ├── __pycache__/         # Python cache files
 │   └── *.py                 # Various functional modules
